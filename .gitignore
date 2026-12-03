@@ -1,0 +1,18 @@
+# 编译产物
+*.ex4
+*.ex5
+
+# 日志与本地配置
+*.log
+*.ini
+
+# 自检样例目录与中间产物
+_test/
+_restored/
+merged.txt
+sample-content.txt
+_test_*.txt
+
+# 系统/编辑器杂项
+Thumbs.db
+.DS_Store
